@@ -30,13 +30,19 @@ dotnet new console -o CSharpLessons.OrganizationApp
 dotnet sln CSharpLessons.sln add CSharpLessons.OrganizationApp
 dotnet add CSharpLessons.OrganizationApp reference CSharpLessons.OrganizationModel
 ```
-
-## 7. Start Visual Sturdio Code
+## 8. Start Visual Sturdio Code
 Start Visual Sturdio Code
 
 ```
 code .
 ```
+## 9. Compile solution
+Compile solution by clicking. The folder .vscode will be created.
+
+## 10. Change output to external console
+In file CSharpLessons\.vscode\launch.json find **console** parameter and set it to **externalTerminal**.
+
+## 11. Run solution.
 
 
 
