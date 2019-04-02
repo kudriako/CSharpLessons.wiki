@@ -26,7 +26,17 @@ The .NET Language-Integrated Query defines a set of general purpose standard que
 ```var longwords = from w in words where w.length > 10;```
 
 
-## Laizy and immediate execution execution
+## Defferedand immediate execution execution
+
+By default, LINQ uses deferred execution.
+
+When we write a LINQ query, it doesn’t execute by itself. It executes, when we access the query results. In other words, execution of the query is deferred until the query variable is iterated over in a foreach loop.
+
+Benefits of Deferred Execution
+
+- It avoids unnecessary query execution and hence improves performance.
+- Query construction and Query execution are decoupled, so we can create the LINQ query in several steps.
+- A deferred execution query is reevaluated when you re-enumerate – hence we always get the latest data.
 
 ## Operators
 
