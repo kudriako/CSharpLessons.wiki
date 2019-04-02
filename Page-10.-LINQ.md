@@ -19,7 +19,12 @@ The .NET Language-Integrated Query defines a set of general purpose standard que
 
 **"Parallel LINQ"** is a parallel implementation of LINQ to Objects.
 
-## Lambda and Query Syntax
+## Lambda vs Query Syntax
+
+```var longWords = words.Where( w => w.length > 10);```
+
+```var longwords = from w in words where w.length > 10;```
+
 
 ## Laizy and immediate execution execution
 
