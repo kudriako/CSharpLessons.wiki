@@ -12,6 +12,7 @@ dotnet add CSharpLessons.OrganizationApp reference CSharpLessons.OrganizationDat
 
 Add .NET Core
 dotnet add CSharpLessons.OrganizationData package Microsoft.EntityFrameworkCore.SqlServer
+
 dotnet add CSharpLessons.OrganizationApp package Microsoft.EntityFrameworkCore
 
 Diagramm
