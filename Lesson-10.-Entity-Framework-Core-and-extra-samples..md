@@ -6,8 +6,11 @@ https://docs.microsoft.com/ru-ru/ef/ef6/
 
 ## Create a project 
 dotnet new classlib -o CSharpLessons.OrganizationData
+
 dotnet sln CSharpLessons.sln add CSharpLessons.OrganizationData
+
 dotnet add CSharpLessons.OrganizationData reference CSharpLessons.OrganizationModel
+
 dotnet add CSharpLessons.OrganizationApp reference CSharpLessons.OrganizationData
 
 ## Add .NET Core
