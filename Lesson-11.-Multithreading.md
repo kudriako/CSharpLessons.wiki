@@ -18,7 +18,26 @@ A **race condition **occurs when two or more threads are able to access shared d
 ![](http://lh6.ggpht.com/_paoZJwM8MDs/TIBdM_ZqJ5I/AAAAAAAABEo/FWshoz0har4/image_thumb%5B20%5D.png?imgmax=800)
 
 
-# Thread Class
+# Thread сlass
 https://docs.microsoft.com/en-us/dotnet/api/system.threading.thread?view=netframework-4.7.2
 
-# Monitor Class
+# Interlocked сlass
+
+# Operator 'lock'
+
+# Monitor сlass
+
+# Mutex 
+
+# Semaphore
+
+# AutoResetEvent class
+
+# ManualResetEvent class
+
+# ThreadPool
+
+# BackgroundWorker
+
+# Exception handling
+AppDomain.UnhandledException
