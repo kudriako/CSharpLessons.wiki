@@ -11,7 +11,7 @@ Interruptions, DMA and controllers
 
 A **deadlock** in C# is a situation where two or more threads are frozen in their execution because they are waiting for each other to finish
 
-A **race condition **occurs when two or more threads are able to access shared data and they try to change it at the same time.
+A **race condition** occurs when two or more threads are able to access shared data and they try to change it at the same time.
 
 # Multithreading in .NET
 
