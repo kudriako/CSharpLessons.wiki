@@ -6,7 +6,7 @@ If you have any I/O-bound needs (such as requesting data from a network or acces
 * Asynchronous Programming Model (APM) 
 * Task-based Asynchronous Pattern (TAP)
 
-# Event-based Asynchronous Pattern
+# Event-based Asynchronous Pattern (obsolete)
 
 The Event-based Asynchronous Pattern (EAP) was introduced with .NET 2.0. 
 
