@@ -25,4 +25,5 @@ Task-based Asynchronous Pattern (TAP), which uses a single method to represent t
 # Links
 1. https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/
 2. https://docs.microsoft.com/en-us/dotnet/standard/asynchronous-programming-patterns/
+3. https://docs.microsoft.com/ru-ru/dotnet/standard/asynchronous-programming-patterns/deciding-when-to-implement-the-event-based-asynchronous-pattern
 
