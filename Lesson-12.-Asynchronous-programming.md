@@ -22,3 +22,6 @@ Asynchronous Programming Model (APM) pattern (also called the IAsyncResult patte
 
 Task-based Asynchronous Pattern (TAP), which uses a single method to represent the initiation and completion of an asynchronous operation. TAP was introduced in the .NET Framework 4. It's the recommended approach to asynchronous programming in .NET. The async and await keywords in C# and the Async and Await operators in Visual Basic add language support for TAP. For more information, see Task-based Asynchronous Pattern (TAP).
 
+# Links
+1. https://docs.microsoft.com/en-us/dotnet/standard/asynchronous-programming-patterns/
+
